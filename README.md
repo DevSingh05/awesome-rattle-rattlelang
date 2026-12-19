@@ -1,4 +1,4 @@
-# Awesome Rattle [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# 🪇 Awesome Rattle [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 <a href="https://github.com/anthropics/rattle"><img align="right" width="104" height="104" src="media/rattle.svg" alt="A coiled rattlesnake with a check mark on its back"></a>
 
