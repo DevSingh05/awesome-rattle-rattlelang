@@ -6,7 +6,7 @@
 
 **New to Rattle?** Follow one function from [the code for `max`](https://github.com/anthropics/rattle/blob/main/rattle/tests/programs/separate/a/src/lib.rt#L24-L29) to [its specification](https://github.com/anthropics/rattle/blob/main/rattle/tests/programs/separate/a/specs/Lib.antt) and [its proof](https://github.com/anthropics/rattle/blob/main/rattle/tests/programs/separate/a/proofs/Lib.antt#L21-L22). The proof splits on the same comparison as the code.
 
-[Suggest a project](https://github.com/rattlelang/awesome-rattle/issues/new?template=project.yml) · [Report a correction](https://github.com/rattlelang/awesome-rattle/issues/new?template=correction.yml)
+[Suggest a project](https://github.com/rattlelang/awesome-rattle/issues/new?template=project.yml) · [Report a correction](https://github.com/rattlelang/awesome-rattle/issues/new?template=correction.yml) · [Join Discord](https://discord.gg/c6Ap8GQkFA)
 
 ## Contents
 
