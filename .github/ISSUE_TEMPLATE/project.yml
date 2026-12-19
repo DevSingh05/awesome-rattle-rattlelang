@@ -1,0 +1,43 @@
+name: Suggest a project
+description: Recommend a Rattle or AnTT resource for the list.
+title: "Suggest "
+labels: ["project suggestion"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Project URL
+      placeholder: https://github.com/owner/project
+    validations:
+      required: true
+  - type: input
+    id: description
+    attributes:
+      label: What does it do?
+      description: Give one concrete sentence that could go in the list.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Where should a reader start?
+      description: Link a file, tutorial or demo. For a proof claim, link the relevant proof or build target and describe its scope.
+    validations:
+      required: true
+  - type: textarea
+    id: distinction
+    attributes:
+      label: What does it add?
+      description: Explain what a reader can learn here that the current entries do not cover.
+    validations:
+      required: true
+  - type: dropdown
+    id: relationship
+    attributes:
+      label: How are you connected to the project?
+      options:
+        - I use it or found it independently
+        - I maintain or contribute to it
+        - I have another affiliation (please explain above)
+    validations:
+      required: true

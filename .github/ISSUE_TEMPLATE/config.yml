@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Contribution guidelines
+    url: https://github.com/rattlelang/awesome-rattle/blob/main/CONTRIBUTING.md
+    about: Read the selection criteria and submission instructions.
